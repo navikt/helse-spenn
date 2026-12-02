@@ -87,4 +87,4 @@ Spørsmål knyttet til koden eller prosjektet kan stilles som issues her på Git
 
 ### For NAV-ansatte
 
-Interne henvendelser kan sendes via Slack i kanalen #område-helse.
+Interne henvendelser kan sendes via Slack i kanalen [#sykepenger-værsågod](https://nav-it.slack.com/archives/C019637N90X).
